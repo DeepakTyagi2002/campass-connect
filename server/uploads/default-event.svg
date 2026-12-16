@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF385C"/>
+      <stop offset="100%" stop-color="#BD1E59"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="980" cy="160" r="220" fill="#FFFFFF" fill-opacity="0.08"/>
+  <circle cx="220" cy="620" r="180" fill="#FFFFFF" fill-opacity="0.08"/>
+  <text x="80" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF">CampusConnect</text>
+  <text x="80" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="500" fill="#FFE4E8">KIET Group of Institutions • Official Campus Event</text>
+</svg>

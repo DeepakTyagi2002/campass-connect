@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="60%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g5)"/>
+  <rect x="70" y="70" width="210" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="102" y="99" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">TECH SEMINAR</text>
+  <text x="70" y="340" font-family="system-ui, sans-serif" font-size="62" font-weight="800" fill="#FFFFFF">Cloud Architecture &amp;</text>
+  <text x="70" y="415" font-family="system-ui, sans-serif" font-size="62" font-weight="800" fill="#F5D0FE">GenAI Systems</text>
+  <text x="70" y="485" font-family="system-ui, sans-serif" font-size="28" fill="#FAE8FF">Industry Keynote &amp; Q&amp;A • Auditorium Block A</text>
+</svg>

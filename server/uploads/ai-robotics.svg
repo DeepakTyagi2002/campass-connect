@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g3)"/>
+  <rect x="70" y="70" width="230" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="102" y="99" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">HANDS-ON LAB</text>
+  <text x="70" y="340" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">AI &amp; Robotics</text>
+  <text x="70" y="415" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#A5F3FC">Workshop</text>
+  <text x="70" y="485" font-family="system-ui, sans-serif" font-size="28" fill="#E0F2FE">Edge Vision, ROS2 &amp; Autonomous Bots • Tech Lab 3</text>
+</svg>
